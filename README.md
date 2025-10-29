@@ -1,2 +1,2 @@
 # new
-a newvrepo for learning
+a newvrepo for learning git and version control
